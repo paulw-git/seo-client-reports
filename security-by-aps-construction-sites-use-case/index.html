@@ -97,7 +97,20 @@
       .cta .wrap { display: block; }
       .cta .button { margin-top: 24px; }
     }
-  </style>
+
+    /* Universal demo-page standard: white sections, black type, compact top spacing. */
+    html, body { background: #ffffff !important; color: #000000 !important; }
+    body, body * { color: #000000 !important; }
+    body, main, header, footer, section, article, aside, .hero, .section, .section-light, .section-pad, .alt, .seo-note, .cta, .card, .panel, .surface, [class*="bg-"] { background-color: #ffffff !important; background-image: none !important; }
+    .hero, .section, .section-pad, .section-light, .seo-note, .cta { padding-top: 28px !important; }
+    .hero .wrap, .hero .shell, .hero .container { padding-top: 28px !important; }
+    .seo-note { padding-bottom: 22px !important; border-bottom: 1px solid #000000 !important; }
+    .seo-note > div { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .seo-note code { color: #000000 !important; background: #ffffff !important; border: 1px solid #000000; padding: 2px 5px; }
+    .eyebrow, .eyebrow::before { display: none !important; }
+    .button, button, .tag, .pill, .hero-card, .card, .compare-card, .result-card, .step, .quote, table, th, td, input, textarea, select { background: #ffffff !important; color: #000000 !important; border-color: #000000 !important; }
+    .button, button { border: 1px solid #000000 !important; }
+</style>
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -113,9 +126,9 @@
 </head>
 <body>
 <main>
+<section class="seo-note"><div class="shell"><strong>SEO planning note</strong><p><strong>Suggested URL:</strong> <code>https://paulw-git.github.io/seo-client-reports/security-by-aps-construction-sites-use-case/</code></p><p><strong>Suggested meta description:</strong> Explore security systems for construction sites and temporary job sites, including mobile surveillance units, proactive video monitoring, AI detection, and remote response from Security by APS.</p></div></section>
 <section class="hero">
 <div class="wrap">
-<span class="eyebrow">Security by APS use case</span>
 <h1>Security systems for construction sites and temporary job sites.</h1>
 <p class="hero-lead">Help protect tools, equipment, materials, vehicles, and unfinished structures with a security approach that can adapt as the site changes.</p>
 <div class="hero-meta">
@@ -132,7 +145,6 @@
 <section class="overview">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">The temporary-site security challenge</span>
 <h2>A job site changes every day, but the security risk does not wait.</h2>
 <p>Construction and temporary job sites can contain valuable tools, machinery, materials, fuel, vehicles, and unfinished structures. They may also have changing access points, temporary fencing, limited lighting, and no permanent security staff after hours.</p>
 </div>
@@ -151,7 +163,6 @@
 <section>
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">A use-case solution</span>
 <h2>Bring security coverage to the site instead of waiting for the site to be finished.</h2>
 <p>Security by APS offers remote video surveillance options for permanent, temporary, and changing locations. The right approach depends on the site layout, power, connectivity, project phase, and response plan.</p>
 </div>
@@ -175,7 +186,6 @@
 <section class="process">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">How the use case works</span>
 <h2>A practical security plan for a changing worksite.</h2>
 </div>
 <div class="grid-2">
@@ -189,7 +199,6 @@
 <section class="results">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">Potential business value</span>
 <h2>More visibility during the hours when the site is quiet.</h2>
 <p>Every job site is different, so results depend on the site design, equipment, monitoring plan, and response procedures. This use case shows the types of protection a properly planned system can help support.</p>
 </div>
@@ -203,7 +212,6 @@
 <section class="faq">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">Construction security questions</span>
 <h2>What project teams often want to know.</h2>
 </div>
 <details open=""><summary>Can a construction site be monitored before permanent utilities are available?</summary><p>Some temporary sites may be candidates for mobile surveillance units or other flexible deployment options. A site review is needed to determine the right combination of power, connectivity, placement, and monitoring.</p></details>
@@ -215,7 +223,6 @@
 <section class="cta">
 <div class="wrap">
 <div>
-<span class="eyebrow">Protect a temporary job site</span>
 <h2>Want to evaluate your construction site’s coverage needs?</h2>
 <p>Talk with Security by APS about a security approach designed around your project phase, site layout, assets, power, connectivity, and response plan.</p>
 </div>

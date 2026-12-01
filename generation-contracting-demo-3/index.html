@@ -29,7 +29,20 @@
     .btn-gc { background: var(--gc-yellow); border-color: var(--gc-yellow); color: var(--gc-charcoal); font-weight: 700; }
     .btn-gc:hover { background: #e2d52d; border-color: #e2d52d; color: var(--gc-charcoal); }
     .disclaimer { color: var(--gc-text); font-size: .9rem; }
-  </style>
+
+    /* Universal demo-page standard: white sections, black type, compact top spacing. */
+    html, body { background: #ffffff !important; color: #000000 !important; }
+    body, body * { color: #000000 !important; }
+    body, main, header, footer, section, article, aside, .hero, .section, .section-light, .section-pad, .alt, .seo-note, .cta, .card, .panel, .surface, [class*="bg-"] { background-color: #ffffff !important; background-image: none !important; }
+    .hero, .section, .section-pad, .section-light, .seo-note, .cta { padding-top: 28px !important; }
+    .hero .wrap, .hero .shell, .hero .container { padding-top: 28px !important; }
+    .seo-note { padding-bottom: 22px !important; border-bottom: 1px solid #000000 !important; }
+    .seo-note > div { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .seo-note code { color: #000000 !important; background: #ffffff !important; border: 1px solid #000000; padding: 2px 5px; }
+    .eyebrow, .eyebrow::before { display: none !important; }
+    .button, button, .tag, .pill, .hero-card, .card, .compare-card, .result-card, .step, .quote, table, th, td, input, textarea, select { background: #ffffff !important; color: #000000 !important; border-color: #000000 !important; }
+    .button, button { border: 1px solid #000000 !important; }
+</style>
 
   <!-- Optional structured data. Keep only facts that are true and visible on the page. -->
   <script type="application/ld+json">
@@ -55,7 +68,6 @@
     <div class="container py-5">
       <div class="row align-items-center">
         <div class="col-lg-8">
-          <p class="eyebrow mb-3">Before &amp; After Case Study</p>
           <h1 class="display-4 fw-bold">Before and After: A Placeholder Restoration Project</h1>
           <p class="lead mt-4 mb-0">This demonstration page uses placeholder copy to show how the visible condition, restoration work, and completed result can be organized for a future Generation Contracting case study.</p>
         </div>
@@ -64,6 +76,7 @@
   </section>
 
   <main>
+<section class="seo-note"><div class="shell"><strong>SEO planning note</strong><p><strong>Suggested URL:</strong> <code>https://paulw-git.github.io/seo-client-reports/generation-contracting-demo-3/</code></p><p><strong>Suggested meta description:</strong> Placeholder case study: this page demonstrates how a Generation Contracting before-and-after project can be presented once verified project details are available.</p></div></section>
     <!-- PROJECT SNAPSHOT: factual, scannable details. -->
     <section class="py-5">
       <div class="container">

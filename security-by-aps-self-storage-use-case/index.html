@@ -110,7 +110,20 @@
       .cta .wrap { display: block; }
       .cta .button { margin-top: 24px; }
     }
-  </style>
+
+    /* Universal demo-page standard: white sections, black type, compact top spacing. */
+    html, body { background: #ffffff !important; color: #000000 !important; }
+    body, body * { color: #000000 !important; }
+    body, main, header, footer, section, article, aside, .hero, .section, .section-light, .section-pad, .alt, .seo-note, .cta, .card, .panel, .surface, [class*="bg-"] { background-color: #ffffff !important; background-image: none !important; }
+    .hero, .section, .section-pad, .section-light, .seo-note, .cta { padding-top: 28px !important; }
+    .hero .wrap, .hero .shell, .hero .container { padding-top: 28px !important; }
+    .seo-note { padding-bottom: 22px !important; border-bottom: 1px solid #000000 !important; }
+    .seo-note > div { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .seo-note code { color: #000000 !important; background: #ffffff !important; border: 1px solid #000000; padding: 2px 5px; }
+    .eyebrow, .eyebrow::before { display: none !important; }
+    .button, button, .tag, .pill, .hero-card, .card, .compare-card, .result-card, .step, .quote, table, th, td, input, textarea, select { background: #ffffff !important; color: #000000 !important; border-color: #000000 !important; }
+    .button, button { border: 1px solid #000000 !important; }
+</style>
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -126,6 +139,7 @@
 </head>
 <body>
 <main>
+<section class="seo-note"><div class="shell"><strong>SEO planning note</strong><p><strong>Suggested URL:</strong> <code>https://paulw-git.github.io/seo-client-reports/security-by-aps-self-storage-use-case/</code></p><p><strong>Suggested meta description:</strong> Explore security systems for self-storage facilities, including proactive video monitoring, AI-assisted detection, remote response, and flexible coverage from Security by APS.</p></div></section>
 <section class="hero">
 <div class="wrap">
 <h1>Security systems for self-storage facilities.</h1>

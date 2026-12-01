@@ -107,7 +107,20 @@
       .cta .wrap { display: block; }
       .cta .button { margin-top: 24px; }
     }
-  </style>
+
+    /* Universal demo-page standard: white sections, black type, compact top spacing. */
+    html, body { background: #ffffff !important; color: #000000 !important; }
+    body, body * { color: #000000 !important; }
+    body, main, header, footer, section, article, aside, .hero, .section, .section-light, .section-pad, .alt, .seo-note, .cta, .card, .panel, .surface, [class*="bg-"] { background-color: #ffffff !important; background-image: none !important; }
+    .hero, .section, .section-pad, .section-light, .seo-note, .cta { padding-top: 28px !important; }
+    .hero .wrap, .hero .shell, .hero .container { padding-top: 28px !important; }
+    .seo-note { padding-bottom: 22px !important; border-bottom: 1px solid #000000 !important; }
+    .seo-note > div { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .seo-note code { color: #000000 !important; background: #ffffff !important; border: 1px solid #000000; padding: 2px 5px; }
+    .eyebrow, .eyebrow::before { display: none !important; }
+    .button, button, .tag, .pill, .hero-card, .card, .compare-card, .result-card, .step, .quote, table, th, td, input, textarea, select { background: #ffffff !important; color: #000000 !important; border-color: #000000 !important; }
+    .button, button { border: 1px solid #000000 !important; }
+</style>
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -123,9 +136,9 @@
 </head>
 <body>
 <main>
+<section class="seo-note"><div class="shell"><strong>SEO planning note</strong><p><strong>Suggested URL:</strong> <code>https://paulw-git.github.io/seo-client-reports/security-by-aps-professional-monitoring-vs-self-monitoring/</code></p><p><strong>Suggested meta description:</strong> Compare professional security monitoring with self-monitoring, including response, availability, alerts, video access, and the questions to ask before choosing an approach.</p></div></section>
 <section class="hero">
 <div class="wrap">
-<span class="eyebrow">Security by APS buyer guide</span>
 <h1>Professional monitoring vs. self-monitoring.</h1>
 <p class="hero-lead">Understand the difference between receiving security alerts yourself and having a professional monitoring team help review and respond to activity around your property.</p>
 <div class="hero-meta">
@@ -142,7 +155,6 @@
 <section class="overview">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">Side-by-side comparison</span>
 <h2>Professional monitoring and self-monitoring at a glance.</h2>
 <p>Use this matrix as a starting point. The exact experience depends on the provider, equipment, monitoring plan, property, and response procedures.</p>
 </div>
@@ -165,7 +177,6 @@
 </section><section class="overview">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">The short answer</span>
 <h2>The biggest difference is who is responsible for the next step.</h2>
 <p>With self-monitoring, alerts go to you or someone on your team and you decide what to do. With professional monitoring, a trained monitoring team is part of the response process according to the plan established for the property.</p>
 </div>
@@ -184,7 +195,6 @@
 <section>
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">Compare the experience</span>
 <h2>Five questions that usually make the decision clearer.</h2>
 <p>Neither approach is automatically right for every home, business, or job site. Start by looking at the practical demands placed on the people responsible for security.</p>
 </div>
@@ -208,7 +218,6 @@
 <section class="process">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">Decision guide</span>
 <h2>When each approach may be a better fit.</h2>
 </div>
 <div class="grid-2">
@@ -223,7 +232,6 @@
 <section class="faq">
 <div class="wrap">
 <div class="section-head">
-<span class="eyebrow">Buyer questions</span>
 <h2>Questions to ask before choosing.</h2>
 </div>
 <details open=""><summary>Does professional monitoring mean I cannot access my cameras?</summary><p>Not necessarily. Ask whether authorized owners or managers can still access live video, recorded events, and system controls remotely.</p></details>
@@ -235,7 +243,6 @@
 <section class="cta">
 <div class="wrap">
 <div>
-<span class="eyebrow">Choose the right level of support</span>
 <h2>Want help comparing monitoring options for your property?</h2>
 <p>Talk with Security by APS about the technology, response plan, and monitoring approach that fit your home, business, or temporary site.</p>
 </div>

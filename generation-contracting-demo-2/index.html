@@ -29,13 +29,26 @@
     .faq-button { color:var(--gc-navy); font-weight:700; }
     .cta-band { background:var(--gc-blue); color:#fff; }
     .cta-band h2 { color:#fff; }
-  </style>
+
+    /* Universal demo-page standard: white sections, black type, compact top spacing. */
+    html, body { background: #ffffff !important; color: #000000 !important; }
+    body, body * { color: #000000 !important; }
+    body, main, header, footer, section, article, aside, .hero, .section, .section-light, .section-pad, .alt, .seo-note, .cta, .card, .panel, .surface, [class*="bg-"] { background-color: #ffffff !important; background-image: none !important; }
+    .hero, .section, .section-pad, .section-light, .seo-note, .cta { padding-top: 28px !important; }
+    .hero .wrap, .hero .shell, .hero .container { padding-top: 28px !important; }
+    .seo-note { padding-bottom: 22px !important; border-bottom: 1px solid #000000 !important; }
+    .seo-note > div { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .seo-note code { color: #000000 !important; background: #ffffff !important; border: 1px solid #000000; padding: 2px 5px; }
+    .eyebrow, .eyebrow::before { display: none !important; }
+    .button, button, .tag, .pill, .hero-card, .card, .compare-card, .result-card, .step, .quote, table, th, td, input, textarea, select { background: #ffffff !important; color: #000000 !important; border-color: #000000 !important; }
+    .button, button { border: 1px solid #000000 !important; }
+</style>
 </head>
 <body>
   <main>
+<section class="seo-note"><div class="shell"><strong>SEO planning note</strong><p><strong>Suggested URL:</strong> <code>https://paulw-git.github.io/seo-client-reports/generation-contracting-demo-2/</code></p><p><strong>Suggested meta description:</strong> Generation Contracting helps commercial property owners recover from water, fire, storm, mold, and structural damage with coordinated restoration and reconstruction services.</p></div></section>
     <header class="hero">
       <div class="container"><div class="row align-items-center"><div class="col-lg-8">
-        <p class="eyebrow mb-3">For Commercial Property Owners</p>
         <h1 class="display-4 mb-4">Protect Your Commercial Property After Damage or Loss</h1>
         <p class="lead mb-4">When a commercial building is damaged, the right response must protect the asset, limit downtime, and support the people who depend on the property. Generation Contracting helps owners move from damage assessment to restoration and reconstruction with a clear plan.</p>
         <div class="d-flex flex-wrap gap-3"><a class="btn btn-orange btn-lg" href="#contact">Discuss Your Property</a><a class="btn btn-outline-light btn-lg" href="#process">See the Process</a></div>
@@ -44,7 +57,6 @@
 
     <section class="section-pad" id="challenges">
       <div class="container"><div class="row justify-content-center text-center mb-5"><div class="col-lg-8">
-        <p class="eyebrow text-primary">The owner’s priorities</p>
         <h2>A damaged building creates financial and operational pressure</h2>
         <p class="lead">Commercial property owners have to think beyond the immediate repair. They are protecting the building’s value, supporting tenants, managing risk, and deciding how quickly the property needs to return to normal use.</p>
       </div></div>
@@ -57,8 +69,7 @@
     </section>
 
     <section class="section-pad section-light" id="services">
-      <div class="container"><div class="row align-items-end mb-5"><div class="col-lg-8">
-        <p class="eyebrow text-primary">Commercial restoration support</p><h2>From emergency response to complete reconstruction</h2>
+      <div class="container"><div class="row align-items-end mb-5"><div class="col-lg-8"><h2>From emergency response to complete reconstruction</h2>
       </div><div class="col-lg-4"><p class="mb-0">The right plan depends on the building, the source of the damage, the affected tenants, and the owner’s business objectives.</p></div></div>
       <div class="row g-4">
         <div class="col-lg-4"><div class="card card-clean p-4"><h3 class="h4">Water and flood damage</h3><p>Leaks, burst pipes, flooding, and plumbing failures can affect finishes, walls, floors, equipment areas, and neighboring spaces.</p><p class="mb-0">Generation Contracting can help owners understand the affected areas and coordinate the repair path from immediate protection through reconstruction.</p></div></div>
@@ -71,8 +82,7 @@
     </section>
 
     <section class="section-pad" id="process">
-      <div class="container"><div class="row justify-content-center text-center mb-5"><div class="col-lg-8">
-        <p class="eyebrow text-primary">A clear path forward</p><h2>What commercial property owners can expect</h2>
+      <div class="container"><div class="row justify-content-center text-center mb-5"><div class="col-lg-8"><h2>What commercial property owners can expect</h2>
         <p class="lead">A strong project begins with a shared understanding of the building, the damage, the priorities, and the decisions that need to be made.</p>
       </div></div>
       <div class="row g-4">
@@ -86,8 +96,7 @@
       </div>
     </section>
 
-    <section class="section-pad section-light"><div class="container"><div class="row g-5 align-items-center"><div class="col-lg-6">
-      <p class="eyebrow text-primary">Questions owners often ask</p><h2>What should I do after commercial property damage?</h2>
+    <section class="section-pad section-light"><div class="container"><div class="row g-5 align-items-center"><div class="col-lg-6"><h2>What should I do after commercial property damage?</h2>
       <p>Start with safety, immediate protection, and documentation. Restrict unsafe areas, record what you can, notify the appropriate stakeholders, and arrange for a qualified review of the building.</p>
       <p>Before making major changes, confirm what documentation is needed for insurance, ownership records, tenants, or regulatory requirements.</p>
     </div><div class="col-lg-6"><div class="accordion" id="faqAccordion">
