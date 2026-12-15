@@ -299,7 +299,21 @@ body.sidebar-collapsed #main{margin-left:var(--sidebar-collapsed-w);}
   <div class="page" id="page-notes">
     <div class="section notes-section">
       <div class="section-title"><svg class="icon"><use href="#bi-clock"/></svg> Call &amp; Email Notes</div>
-      <article class="note-card note-card-current" data-note-date="2026-12-14-jim">
+      <article class="note-card note-card-current" data-note-date="2026-12-14-jim-tracking">
+  <div class="note-card-head"><span class="note-date">December 14, 2026</span><span class="note-tag">Email and tracking-code attachment from Jim</span></div>
+  <h3>Tracking setup for Matteson and Palos</h3>
+  <ul>
+    <li><strong>Separate account setup:</strong><br>Each office needs its own Google Tag Manager web container and Microsoft Clarity project. Jim’s account, <code>almondjim@gmail.com</code>, should be added with account and publishing access in GTM, administrator access in Clarity, and administrator or editor access in each GA4 property.</li>
+    <li><strong>GA4 measurement IDs:</strong><br>Jim identified <code>G-YPNENDG7NM</code> and <code>G-ZCJG9XH4SD</code> on the current Matteson site and <code>G-6ZTTH9NLT5</code> for Palos. He advised leaving <code>AW-16497047810</code> out because it appears to be an old agency tag rather than the current Google tag.</li>
+    <li><strong>GTM installation:</strong><br>The same GTM code structure is used on both sites, with separate container IDs. GTM snippet A belongs as high in the head as possible on every page. GTM snippet B belongs immediately after the opening body tag on every page. The attached text file contains the snippets with a <code>GTM-XXXXXXX</code> placeholder that must be replaced with the correct container ID for each office.</li>
+    <li><strong>Form tracking:</strong><br>The attached Formspree script should be placed in the footer on every page only if the page-builder forms do not already submit by AJAX. It sends a <code>generate_lead</code> event to the data layer only after Formspree accepts the submission. If the forms already use AJAX, skip the full script and add only the two data-layer lines to the successful submission callback. Both methods must not be used together because that could count each lead twice.</li>
+    <li><strong>GTM tags and triggers:</strong><br>Inside each container, add the office’s Google tag with its GA4 measurement ID using an Initialization — All Pages trigger. Add a GA4 <code>generate_lead</code> event tag using a Custom Event trigger with event name <code>generate_lead</code>. Add a GA4 <code>phone_click</code> event tag for link clicks where the Click URL starts with <code>tel:</code>. Add the office’s Microsoft Clarity tag using the Community Template Gallery or a Custom HTML install snippet, with an All Pages trigger. Publish each container after testing.</li>
+    <li><strong>GA4 key events:</strong><br>After the first tests arrive, mark <code>generate_lead</code> and <code>phone_click</code> as key events in each GA4 property. Jim plans to link GA4 to both Google Ads accounts and import the key events into Ads after access is granted.</li>
+    <li><strong>Staging tests:</strong><br>Use GTM Preview on the staging sites to submit one test form and click one phone link at each office. Send Jim the exact test times so he can verify both events in GA4 Realtime. Repeat the same tests on the live domains after the switch.</li>
+    <li><strong>Launch safeguards:</strong><br>Give Jim notice one day before the switchover. SSL must be active on GoDaddy before the DNS change, and HTTPS should be checked on both live domains immediately after launch. If either site is not secure, Jim will pause the ads until the issue clears. After launch, verify both domains in Search Console, submit the sitemaps, and complete a joint QA review of the advertising landing pages.</li>
+    <li><strong>Implementation source:</strong><br>Jim’s email and the attached <code>Dr-Shah-Tracking-Code-for-Paul-121426.txt</code> file provide the code placement, event names, trigger settings, and account-access requirements. The IDs above should be confirmed against the correct office property before the containers are published.</li>
+  </ul>
+</article><article class="note-card note-card-current" data-note-date="2026-12-14-jim">
   <div class="note-card-head"><span class="note-date">December 14, 2026</span><span class="note-tag">Call with Jim Lillig</span></div>
   <h3>Website migration, tracking setup, and paid-search planning</h3>
   <ul>
